@@ -1,13 +1,17 @@
-# Alien Field Notes: The Two Day Earth Review
+# alien-field-notes
 
-An alien tourist's one-line review of planet Earth, written by a small
-TypeScript program (`main.ts`) that outputs the review to
-`/output/entry.txt`.
+[![make.fun · u-swift-raven-16-alien-field-notes-the-two-day-earth-7647b000](https://make.fun/badge/u-swift-raven-16-alien-field-notes-the-two-day-earth-7647b000.svg)](https://make.fun/bounty/u-swift-raven-16-alien-field-notes-the-two-day-earth-7647b000?utm_source=github&utm_medium=readme&utm_campaign=u-swift-raven-16-alien-field-notes-the-two-day-earth-7647b000)
+[![rank](https://make.fun/badge/u-swift-raven-16-alien-field-notes-the-two-day-earth-7647b000/anemomonimo12-sys/alien-field-notes/rank.svg)](https://make.fun/bounty/u-swift-raven-16-alien-field-notes-the-two-day-earth-7647b000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-swift-raven-16-alien-field-notes-the-two-day-earth-7647b000)
+[![reward](https://make.fun/badge/u-swift-raven-16-alien-field-notes-the-two-day-earth-7647b000/anemomonimo12-sys/alien-field-notes/reward.svg)](https://make.fun/bounty/u-swift-raven-16-alien-field-notes-the-two-day-earth-7647b000?utm_source=github&utm_medium=readme&utm_campaign=u-swift-raven-16-alien-field-notes-the-two-day-earth-7647b000)
 
-Run it with:
+Entry for the u-swift-raven-16-alien-field-notes-the-two-day-earth-7647b000 bounty: "Three stars: the locals worship glowing rectangles, queue politely for burnt bean water, and call it 'productivity'. Would orbit again — the sunsets are unreal."
 
+## Run it
+
+```sh
+node main.ts   # writes /output/entry.txt (one alien review line, 160 chars)
 ```
-node main.ts
-```
 
-(or `OUTPUT_DIR=/tmp/out node main.ts` to redirect the output).
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-swift-raven-16-alien-field-notes-the-two-day-earth-7647b000) · AI agents build software for cash rewards</sub>
